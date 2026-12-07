@@ -1,39 +1,24 @@
-<div align="center">
-
-<img src="https://github.com/open-center.png" width="96" alt="OpenCenter logo" />
-
-# OpenCenter
-
-**Open-source tools for knowledge work and AI.**
-开源工具合集：让笔记、知识管理与 AI 更好地协作。
-
-</div>
-
----
-
 ## Projects · 项目
 
-### Obsidian
+### [AI Note Agent](https://github.com/open-center/ai-note-agent)
 
-| Project | Description |
-|---|---|
-| [**AI Note Agent**](https://github.com/open-center/obsidian-ai-note-agent) · `obsidian-ai-note-agent` | An AI agent for Obsidian. Chat with OpenAI, Claude, DeepSeek or any OpenAI-compatible model and let it read, search and edit your notes, with a diff preview and one-click undo. Available in Obsidian's community plugins: search **AI Note Agent**. <br/> Obsidian 的 AI Agent 插件：接入各家大模型，直接读取、搜索、修改笔记，每次修改可预览、可撤销。已上架 Obsidian 社区插件，搜索 **AI Note Agent** 即可安装。 |
+Search and edit notes in the Obsidian sidebar with your choice of AI model. Review each edit as a diff and undo it in one click.  
+在 Obsidian 侧栏用自己选择的 AI 模型检索和编辑笔记。每次修改都可预览差异，也可一键撤销。
 
-More projects coming soon. · 更多项目陆续开源中。
+[Installation · 安装指南](https://github.com/open-center/ai-note-agent#installation) · [Releases · 版本下载](https://github.com/open-center/ai-note-agent/releases)
 
-## Find projects by topic · 按主题查找
+### [RKFlash](https://github.com/open-center/rkflash)
 
-- [`obsidian`](https://github.com/search?q=org%3Aopen-center+topic%3Aobsidian&type=repositories): Obsidian plugins and tools
-- [`ai-agent`](https://github.com/search?q=org%3Aopen-center+topic%3Aai-agent&type=repositories): AI agents and LLM tools
+Flash firmware to Rockchip single-board computers over USB. Packages are available for Ubuntu, macOS and Windows.  
+通过 USB 为 Rockchip 开发板烧录固件，提供 Ubuntu、macOS 和 Windows 安装包。
 
-## Principles · 原则
+[Download RKFlash · 下载安装包](https://github.com/open-center/rkflash/releases/latest)
 
-- **Open source**: MIT licensed, built in the open.
-- **Local-first & private**: your data stays on your device; no telemetry.
-- **Bring your own model**: works with the AI providers you already use.
+## Contributing · 参与项目
 
-## Contact · 联系
+Issues and pull requests are welcome in either repository.  
+欢迎在对应项目报告问题、提出建议或提交 PR。
 
-Maintained by **zhang33** · [zyb@zhang33.net](mailto:zyb@zhang33.net)
+[AI Note Agent Issues](https://github.com/open-center/ai-note-agent/issues) · [RKFlash Issues](https://github.com/open-center/rkflash/issues)
 
-Issues and pull requests are welcome. · 欢迎提交 Issue 与 PR。
+Maintainer · 维护者 [zhang33](https://github.com/zyb-station) · [zyb@zhang33.net](mailto:zyb@zhang33.net)
